@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+header {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.main_link {
+    position: absolute;
+    left: 20px;
+    top: 40%;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.main_link:hover {
+    text-decoration: underline;
+}
+
+.add_item {
+    background-color: white;
+    border: 2px solid lightgray;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.add_item h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, button {
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+button.add_item_button {
+    background-color: #28a745;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button.add_item_button:hover {
+    background-color: #218838;
+}
+
+.items_table {
+    max-width: 90%;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #007bff;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid lightgray;
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit_link {
+    text-decoration: none; 
+}
+
+button.edit_button {
+    background-color: #ffc107;
+}
+
+button.edit_button:hover {
+    background-color: #e0a800;
+}
+
+button.delete_button {
+    background-color: #dc3545;
+    color: white;
+}
+
+button.delete_button:hover {
+    background-color: #c82333;
+}

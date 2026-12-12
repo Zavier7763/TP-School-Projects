@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<head>
+
+    <title>Add Items Page</title>
+    <link rel="stylesheet" href="css/add_items_page.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Add Items Page</h1>
+        <a href="main_page.html" class="main_link">← Back to Main Page</a>
+
+    </header>
+
+    <main>
+
+        <section class="add_item">
+
+            <h2>Add New Item</h2>
+            <form id="addItemForm" action="/add_item" method="POST" enctype="multipart/form-data">
+
+                <label for="item_name">Item Name:</label>
+                <input type="text" id="item_name" name="item_name" placeholder="Enter item name e.g. water" maxlength="50" required>
+
+                <label for="item_cost">Item Cost:</label>
+                <input type="number" id="item_cost" name="item_cost" placeholder="Enter item cost e.g. 3.50" min="0" step="0.01" required>
+                
+                <label for="item_image">Item Image:</label>
+                <input type="text" id="item_image" name="item_image" placeholder="Enter image name e.g. water.png" maxlength="50" required>
+
+                <label for="item_availability">Item Availability:</label>
+                <select id="item_availability" name="item_availability" required>
+                    <option value="Available">Available</option>
+                    <option value="Out of Stock">Out of Stock</option>
+                </select>
+
+                <label for="item_quantity">Quantity:</label>
+                <input type="number" id="item_quantity" name="item_quantity" placeholder="Enter quantity" min="0" required>
+
+                <button type="submit" class="add_item_button">Add Item</button>
+
+            </form>
+        </section>
+
+        <section class="items_table">
+
+            <h2>Existing Items</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Cost</th>
+                        <th>Availability</th>
+                        <th>Quantity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="itemsTableBody">
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="js/add_items_page.js"></script>
+</body>
+</html>

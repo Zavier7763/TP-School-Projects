@@ -1,0 +1,182 @@
+.event-form-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px 40px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.event-form-container h1 {
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.event-form-container label {
+    font-weight: bold;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 6px;
+}
+
+.event-form-container input[type="text"],
+.event-form-container input[type="date"],
+.event-form-container input[type="time"],
+.event-form-container input[type="datetime-local"],
+.event-form-container textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-form-container input[type="date"]:focus,
+.event-form-container input[type="time"]:focus,
+.event-form-container input[type="text"]:focus,
+.event-form-container input[type="datetime-local"]:focus,
+.event-form-container textarea:focus {
+    outline: none;
+    border-color: #226ff0;
+    box-shadow: 0 0 0 3px rgba(34, 111, 240, 0.1);
+}
+
+.event-form-container textarea {
+    height: 200px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+/* Date and Time Input Styling */
+.event-form-container input[type="date"],
+.event-form-container input[type="time"] {
+    cursor: pointer;
+}
+
+.event-form-container input[type="date"]::-webkit-calendar-picker-indicator,
+.event-form-container input[type="time"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 4px;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.event-form-container input[type="date"]:hover::-webkit-calendar-picker-indicator,
+.event-form-container input[type="time"]:hover::-webkit-calendar-picker-indicator {
+    opacity: 1;
+}
+
+.event-form-container select {
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    transition: box-shadow 0.15s ease, border-color 0.15s ease, transform 0.05s ease;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.event-form-container select:focus {
+    border-color: #7aa7ff;
+    box-shadow: 0 6px 18px rgba(34, 111, 240, 0.12);
+    transform: translateY(-1px);
+}
+
+.event-form-container .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+    margin-top: 8px;
+}
+
+.event-form-container .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #666666;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: default;
+}
+
+.event-form-container .tag .tag-remove {
+    margin-right: 0;
+    cursor: pointer;
+    opacity: 0.95;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 3px;
+    padding: 0 4px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-form-container .tag:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+.event-form-container .add-tag-btn {
+    padding: 8px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.event-form-container .add-tag-btn:hover {
+    background: #0056b3;
+}
+
+.event-form-container .add-tag-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.event-form-container .button-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: fit-content;
+}
+
+.event-form-container .create-btn {
+    padding: 8px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.event-form-container .create-btn:hover {
+    background: #218838;
+}
+
+.event-form-container .cancel-btn {
+    padding: 8px 20px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.event-form-container .cancel-btn:hover {
+    background: #5a6268;
+}

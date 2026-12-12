@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    max-width: 1400px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 4px;
+}
+
+.main {
+    flex: 1;
+}

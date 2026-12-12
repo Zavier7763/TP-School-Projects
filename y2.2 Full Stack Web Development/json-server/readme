@@ -1,0 +1,10 @@
+AI Additional Feature:
+
+The frontend sends a request with the user’s chosen interests and time frame (plus user ID).
+The backend builds a user profile from those inputs.
+If the user has activity history, it adds their most‑clicked categories, recent views, registrations, and searches to that profile.
+The backend pulls up to 20 upcoming “open” events from the database (only limited by date range).
+It sends the full user profile and the list of candidate events to OpenAI.
+OpenAI picks the best events and returns a JSON response with a summary message and reasons.
+The backend matches the returned event IDs to real event data and builds the final response.
+If OpenAI fails, the backend falls back to basic database filtering using the user’s interests and returns generic reasons.

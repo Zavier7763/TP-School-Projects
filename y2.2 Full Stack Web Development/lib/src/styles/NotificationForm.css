@@ -1,0 +1,90 @@
+.notification-form-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px 40px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.notification-form-container h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.notification-form-container .notification-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-form-container .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-form-container .form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 20px;
+}
+
+.notification-form-container .form-group select,
+.notification-form-container .form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.notification-form-container .form-group textarea {
+    height: 160px;
+    resize: vertical;
+}
+
+.notification-form-container .button-bar {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.notification-form-container .send-btn {
+    padding: 8px 20px;
+    background-color: #ff9800;
+    color: white;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.notification-form-container .send-btn:hover:not(:disabled) {
+    background-color: #e68900;
+}
+
+.notification-form-container .save-btn {
+    padding: 8px 20px;
+    background-color: #ffc107;
+    color: white;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.notification-form-container .save-btn:hover {
+    background-color: #e0a800;
+}
+
+.notification-form-container .send-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.notification-form-container .error-message {
+    margin-top: 20px;
+    color: red;
+    font-weight: bold;
+}

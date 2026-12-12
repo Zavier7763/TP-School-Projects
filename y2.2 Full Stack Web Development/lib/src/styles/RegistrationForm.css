@@ -1,0 +1,77 @@
+.registration-form-label {
+  display: block;
+  margin: 24px 0 6px;
+  font-weight: bold;
+}
+
+.registration-form-required {
+  color: #c0392b;
+}
+
+.registration-form-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.registration-form-textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  min-height: 80px;
+  resize: vertical;
+}
+
+.registration-form-radio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.registration-form-radio-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.registration-form-button-bar {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.registration-form-submit-btn {
+  padding: 8px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.registration-form-submit-btn:hover {
+  background: #218838;
+}
+
+.registration-form-back-btn {
+  padding: 8px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.registration-form-back-btn:hover {
+  background: #0056b3;
+}

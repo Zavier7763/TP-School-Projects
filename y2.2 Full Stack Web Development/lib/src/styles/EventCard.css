@@ -1,0 +1,189 @@
+.event-card {
+  position: relative;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-card .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.event-card .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #666666;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: default;
+}
+
+.event-card .tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+.event-card .title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.event-card .meta {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.event-card .short-description {
+  font-size: 14px;
+  line-height: 1.5;
+  line-clamp: 3;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: calc(1.5em * 3);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  margin-bottom: 12px;
+}
+
+.event-card .footer {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+  margin-top: auto;
+}
+
+.event-card .view-btn {
+  padding: 5px 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.event-card .view-btn:hover {
+  background: #0056cc;
+}
+
+.event-card .register-btn {
+  padding: 5px 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: 8px;
+  transition: background 0.2s ease;
+}
+
+.event-card .register-btn:hover {
+  background: #218838;
+}
+
+.event-card .registered-btn {
+  padding: 6px 10px;
+  background: #5cb85c;
+  color: white;
+  border: none;
+  font-size: 13px;
+  border-radius: 4px;
+  margin-left: 8px;
+  cursor: default;
+  opacity: 0.9;
+}
+
+.event-card .ended-btn,
+.event-card .completed-btn {
+  padding: 6px 10px;
+  background: #888;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 6px;
+  margin-left: 8px;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.star-btn {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s ease;
+  z-index: 2;
+}
+
+.star-btn.filled {
+  color: gold;
+}
+
+.publish-btn {
+  padding: 6px 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: 8px;
+  transition: background 0.2s ease;
+}
+
+.publish-btn:hover {
+  background: #218838;
+}
+
+.notify-btn {
+  padding: 6px 12px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  font-size: 13px;
+  border-radius: 4px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.notify-btn:hover {
+  background: #e68900;
+}
+
+.end-event-btn {
+  padding: 6px 12px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  font-size: 13px;
+  border-radius: 4px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.end-event-btn:hover {
+  background: #c82333;
+}

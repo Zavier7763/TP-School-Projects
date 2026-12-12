@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Public Recipe Manager</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+
+    <div class="nav-bar">
+        <span>Recipes</span>
+    </div>
+
+    <div class="container">
+
+        <div id="main-list-view">
+            <div class="content-wrapper">
+                <h2 class="section-title">Your Recipes</h2>
+
+                <div class="filter-bar">
+
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search recipes..."
+                        oninput="resetSearch()" maxlength="100">
+                    <select id="difficultyFilter" class="filter-select" onchange="resetSearch()">
+                        <option value="All">Filter by difficulty...</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+
+                <button class="create-recipe-btn" id="open-create-recipe-modal">Create Recipe</button>
+
+                <div id="recipe-container" class="grid-container">
+                </div>
+
+                <div class="pagination-bar">
+                    <button id="prevBtn" onclick="changePage(-1)">Previous</button>
+                    <span id="pageInfo">Page 1 of 1</span>
+                    <button id="nextBtn" onclick="changePage(1)">Next</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="recipe-details-view" style="display: none;">
+            <div class="content-wrapper details-wrapper">
+                <div class="details-top-bar">
+                    <span onclick="goBack()" class="back-icon">&#8592;</span>
+                    <h2 id="detail-name">Recipe Name</h2>
+                    <span class="spacer"></span>
+                </div>
+                <div class="details-meta-row">
+                    <span id="detail-time">Time Required: --</span>
+                    <span id="detail-servings">Servings: --</span>
+                    <span id="detail-difficulty">Difficulty: --</span>
+                </div>
+                <h3 class="details-section-title">Ingredients</h3>
+                <ul id="detail-ingredients" class="details-list"></ul>
+                <h3 class="details-section-title">Steps</h3>
+                <ol id="detail-steps" class="details-list"></ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="create-recipe-modal" class="modal">
+        <div class="modal-wrapper">
+            <div class="modal-content">
+                <form id="create-form">
+
+                    <div class="back-row">
+                        <span class="back-arrow" id="create-back-arrow">&#8592;</span>
+                        <h2>Create Recipe</h2>
+                    </div>
+
+                    <label for="create-name">Name:</label>
+                    <input type="text" id="create-name" class="input-field">
+
+                    <label for="create-description">Description:</label>
+                    <textarea id="create-description" class="input-field" rows="2"></textarea>
+
+                    <label>Ingredients:</label>
+                    <div id="ingredient-list"></div>
+                    <button type="button" class="add-ingredient-btn" id="add-ingredient-btn">+ Add An
+                        Ingredient</button>
+
+                    <label>Steps:</label>
+                    <div id="step-list"></div>
+                    <button type="button" class="add-step-btn" id="add-step-btn">+ Add A Step</button>
+                    <label for="create-time-required">Time Required:</label>
+                    <input type="text" id="create-time-required" class="input-field">
+
+                    <label for="create-servings">Servings:</label>
+                    <input type="number" id="create-servings" class="input-field">
+
+                    <label for="create-difficulty">Difficulty:</label>
+                    <select id="create-difficulty" class="input-field">
+                        <option>Easy</option>
+                        <option>Medium</option>
+                        <option>Hard</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn" id="create-submit-btn">Submit</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="update-recipe-modal" class="modal">
+        <div class="modal-wrapper">
+            <div class="modal-content">
+                <form id="update-form">
+
+                    <div class="back-row">
+                        <span class="back-arrow" id="update-back-arrow">&#8592;</span>
+                        <h2>Update Recipe</h2>
+                    </div>
+
+                    <label for="update-name">Name:</label>
+                    <input type="text" id="update-name" class="input-field">
+
+                    <label for="update-description">Description:</label>
+                    <textarea id="update-description" class="input-field" rows="2"></textarea>
+
+                    <label>Ingredients:</label>
+                    <div id="update-ingredient-list"></div>
+                    <button type="button" class="add-btn" id="update-add-ingredient-btn">+ Add An Ingredient</button>
+
+                    <label>Steps:</label>
+                    <div id="update-step-list"></div>
+                    <button type="button" class="add-btn" id="update-add-step-btn">+ Add A Step</button>
+
+                    <label for="update-time-required">Time Required:</label>
+                    <input type="text" id="update-time-required" class="input-field">
+
+                    <label for="update-servings">Servings:</label>
+                    <input type="number" id="update-servings" class="input-field">
+
+                    <label for="update-difficulty">Difficulty:</label>
+                    <select id="update-difficulty" class="input-field">
+                        <option>Easy</option>
+                        <option>Medium</option>
+                        <option>Hard</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn" id="update-submit-btn">Update</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./js/jeff-sim.js"></script>
+    <script src="js/victor-ho.js"></script>
+    <script src="./js/zavier-lam.js"></script>
+</body>
+
+</html>

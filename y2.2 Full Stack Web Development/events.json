@@ -1,0 +1,79 @@
+[
+  {
+    "_id": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "title": "Web Dev Bootcamp",
+    "shortDesc": "Learn full-stack web development with hands-on projects.",
+    "description": "Welcome to our intensive Web Development Bootcamp!\n\nThis 4-day program is designed to transform you into a capable full-stack developer.\n\nWhat You'll Learn:\nHTML5 & CSS3 - Structure and style modern web pages\nJavaScript - Core programming concepts and ES6+ features\nReact - Building dynamic user interfaces with components, hooks, and state management\nNode.js & Express - Creating robust backend servers and APIs\nDatabase Fundamentals - Working with MongoDB and SQL\nDeployment - Publishing your applications to the cloud\n\nHands-On Project:\nYou'll build a complete e-commerce application from scratch, including product listings, shopping cart, user authentication, and payment integration.\n\nSchedule:\nDay 1: HTML/CSS Fundamentals & JavaScript Basics\nDay 2: Advanced JavaScript & Introduction to React\nDay 3: React Deep Dive & Backend with Node.js\nDay 4: Database Integration, Deployment & Final Project\n\nWhat's Included:\nAll course materials and code repositories\nDaily lunch and refreshments\nWiFi and laptop workspace\nCertificate of completion\nPost-bootcamp mentorship access\n\nPrerequisites:\nBasic understanding of HTML/CSS helpful but not required. Bring your own laptop with Node.js pre-installed.",
+    "eventDate": "2026-02-28T11:00:00.000+00:00",
+    "location": "LT7",
+    "organisedBy": "IITSC",
+    "categoryTags": [
+      "Information Technology",
+      "Career"
+    ],
+    "createdBy": {
+      "$oid": "697d0375ae754a798a807601"
+    },
+    "createdAt": "2025-12-26T03:50:30.389+00:00",
+    "status": "open"
+  },
+  {
+    "_id": {
+      "$oid": "697d03c0ae754a798a807606"
+    },
+    "title": "AI learning workshop",
+    "shortDesc": "Introduction to AI, ML models, and practical Python applications.",
+    "description": "Unlock the power of Artificial Intelligence and Machine Learning in this comprehensive masterclass!\n\nCourse Overview:\nDiscover how machine learning is transforming industries and learn to build intelligent systems from scratch. This masterclass covers both theory and practical applications, with extensive hands-on labs.\n\nCore Topics:\nIntroduction to AI & Machine Learning - Concepts and real-world applications\nSupervised Learning - Regression, classification, and decision trees\nUnsupervised Learning - Clustering, dimensionality reduction, and anomaly detection\nNeural Networks & Deep Learning - Fundamentals and practical implementations\nNatural Language Processing - Text analysis and sentiment classification\nComputer Vision - Image recognition and object detection basics\n\nTools & Libraries:\nPython 3 - Primary programming language\nTensorFlow & Keras - Deep learning frameworks\nscikit-learn - Machine learning toolkit\nPandas & NumPy - Data manipulation and analysis\nJupyter Notebooks - Interactive coding environment\n\nLabs & Projects:\nWork on real datasets including housing prices, iris classification, and image recognition tasks.\n\nWho Should Attend:\nStudents interested in AI and data science careers\nSoftware developers wanting to add ML skills\nAnyone curious about how AI works\n\nTechnical Requirements:\nLaptop with Python 3.8+ installed\nIntermediate programming knowledge recommended\nEnthusiasm to learn!",
+    "eventDate": "2026-02-19T03:00:00.000+00:00",
+    "location": "LT2",
+    "organisedBy": "IITSC",
+    "categoryTags": [
+      "Information Technology"
+    ],
+    "createdBy": {
+      "$oid": "697d0375ae754a798a807601"
+    },
+    "createdAt": "2025-12-26T03:53:52.003+00:00",
+    "status": "closed"
+  },
+  {
+    "_id": {
+      "$oid": "697d03c0ae754a798a807607"
+    },
+    "title": "Sports Day 2025",
+    "shortDesc": "Participate in various sports competitions: football, basketball, volleyball, and track & field.",
+    "description": "Join us for an exciting Sports Day 2025 - a celebration of athletic excellence and team spirit!\n\nEvent Schedule:\n08:00 AM - Registration & Opening Ceremony\n08:30 AM - Warm-up & Safety Briefing\n09:00 AM - 5v5 Football Tournament\n10:30 AM - 3v3 Basketball Tournament\n12:00 PM - Lunch Break (Free meal for all participants)\n01:00 PM - Volleyball Championship\n02:30 PM - Track & Field Events\n100m Sprint\n400m Relay Race\nLong Jump Challenge\nShot Put Competition\n03:45 PM - Mixed Sports Challenge (Fun team activities)\n04:30 PM - Prize Presentation & Closing Ceremony\n\nCompetition Details:\nFootball: 5-a-side matches, knockout format\nBasketball: 3v3 teams, fast-paced action\nVolleyball: Round-robin tournament\nTrack & Field: Individual and team events\nMixed Challenge: Obstacle course and team relays\n\nWhat's Provided:\nProfessional sports equipment\nTeam jerseys (keep as souvenir)\nFree lunch and refreshments throughout the day\nFirst aid and medical support on-site\nProfessional referee and timing services\nMedals for 1st, 2nd, and 3rd place teams\nPrizes and recognition ceremony\n\nParticipation:\nBoth individual and team registrations welcome. Build your own team or join as an individual!",
+    "eventDate": "2026-02-26T12:00:00.000+00:00",
+    "location": "LT5",
+    "organisedBy": "TPSU",
+    "categoryTags": [
+      "Sports"
+    ],
+    "createdBy": {
+      "$oid": "697d0375ae754a798a807601"
+    },
+    "createdAt": "2025-12-26T04:04:27.519+00:00",
+    "status": "completed"
+  },
+  {
+    "_id": {
+      "$oid": "697d03c0ae754a798a807608"
+    },
+    "title": "Cybersecurity Intro",
+    "shortDesc": "Network with industry professionals and explore career opportunities.",
+    "description": "Start your day right with networking! Our Business Networking Breakfast brings together ambitious students and industry professionals in an intimate, friendly setting.\n\nEvent Highlights:\nMix & Mingle with senior professionals from leading tech, finance, and consulting companies\nLearn about career paths, internship opportunities, and industry trends\nEnjoy fresh pastries, coffee, tea, and juice while networking\nShare your aspirations and get personalized career advice\nExchange contact information in a relaxed breakfast atmosphere\n\nWho Will Be There:\nCompanies represented include:\nTechnology: Software engineers, product managers, UX designers\nFinance: Analysts, traders, financial advisors\nConsulting: Strategy consultants, business analysts\nStartups: Founders and early-stage entrepreneurs\n\nWhat to Bring:\nBusiness cards (get some printed before the event!)\nA notebook or phone to jot down contact info\nYour enthusiasm and genuine interest in learning\nComfortable, professional attire\n\nTips for Success:\nArrive early to beat the crowds\nCome with 2-3 specific questions prepared\nListen more than you talk\nFollow up with new contacts within a week\n\nVenue:\nRooftop Restaurant, Building C - with stunning morning views!\n\nTime:\n7:30 AM - 9:30 AM (Breakfast starts at 7:30, professionals arrive at 8:00)\n\nNo RSVP pressure - this is informal and welcoming to all students!",
+    "eventDate": "2026-02-28T12:00:00.000+00:00",
+    "location": "LT2",
+    "organisedBy": "CDFSIG",
+    "categoryTags": [
+      "Cybersecurity"
+    ],
+    "createdBy": {
+      "$oid": "697d0375ae754a798a807601"
+    },
+    "createdAt": "2025-12-26T04:14:00.174+00:00",
+    "status": "open"
+  }
+]

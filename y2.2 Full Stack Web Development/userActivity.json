@@ -1,0 +1,238 @@
+[
+  {
+    "_id": {
+      "$oid": "697d0500ae754a798a807620"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075fe"
+    },
+    "viewedEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "viewedAt": "2025-12-20T08:30:15.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807606"
+        },
+        "viewedAt": "2025-12-21T14:20:42.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807607"
+        },
+        "viewedAt": "2025-12-22T10:15:30.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807608"
+        },
+        "viewedAt": "2025-12-23T16:45:12.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "viewedAt": "2025-12-25T09:30:22.000+00:00"
+      }
+    ],
+    "clickedCategories": [
+      {
+        "category": "Information Technology",
+        "count": 12,
+        "lastClicked": "2025-12-25T11:20:30.000+00:00"
+      },
+      {
+        "category": "Career",
+        "count": 8,
+        "lastClicked": "2025-12-24T15:10:45.000+00:00"
+      },
+      {
+        "category": "Sports",
+        "count": 3,
+        "lastClicked": "2025-12-22T10:15:00.000+00:00"
+      }
+    ],
+    "searchQueries": [
+      {
+        "query": "web development",
+        "timestamp": "2025-12-20T08:25:10.000+00:00"
+      },
+      {
+        "query": "javascript workshop",
+        "timestamp": "2025-12-21T14:15:30.000+00:00"
+      },
+      {
+        "query": "react tutorial",
+        "timestamp": "2025-12-23T09:40:22.000+00:00"
+      },
+      {
+        "query": "bootcamp",
+        "timestamp": "2025-12-24T16:30:15.000+00:00"
+      }
+    ],
+    "registeredEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "registeredAt": "2025-12-26T04:19:12.080+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807607"
+        },
+        "registeredAt": "2025-12-26T04:08:42.600+00:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "697d0500ae754a798a807621"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075ff"
+    },
+    "viewedEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807606"
+        },
+        "viewedAt": "2025-12-19T13:20:15.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807608"
+        },
+        "viewedAt": "2025-12-20T11:35:42.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807607"
+        },
+        "viewedAt": "2025-12-21T09:15:30.000+00:00"
+      }
+    ],
+    "clickedCategories": [
+      {
+        "category": "Cybersecurity",
+        "count": 15,
+        "lastClicked": "2025-12-25T14:30:20.000+00:00"
+      },
+      {
+        "category": "Information Technology",
+        "count": 9,
+        "lastClicked": "2025-12-24T10:45:15.000+00:00"
+      },
+      {
+        "category": "Career",
+        "count": 5,
+        "lastClicked": "2025-12-23T16:20:30.000+00:00"
+      },
+      {
+        "category": "Sports",
+        "count": 2,
+        "lastClicked": "2025-12-21T09:10:00.000+00:00"
+      }
+    ],
+    "searchQueries": [
+      {
+        "query": "cybersecurity workshop",
+        "timestamp": "2025-12-19T12:50:10.000+00:00"
+      },
+      {
+        "query": "networking event",
+        "timestamp": "2025-12-20T11:30:25.000+00:00"
+      },
+      {
+        "query": "security",
+        "timestamp": "2025-12-22T14:20:35.000+00:00"
+      },
+      {
+        "query": "ethical hacking",
+        "timestamp": "2025-12-23T10:15:40.000+00:00"
+      },
+      {
+        "query": "career fair",
+        "timestamp": "2025-12-24T15:40:50.000+00:00"
+      }
+    ],
+    "registeredEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "registeredAt": "2025-12-26T04:20:01.722+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807607"
+        },
+        "registeredAt": "2025-12-26T04:10:00.183+00:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "697d0500ae754a798a807622"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "viewedEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "viewedAt": "2025-12-24T10:20:30.000+00:00"
+      },
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807608"
+        },
+        "viewedAt": "2025-12-25T14:15:45.000+00:00"
+      }
+    ],
+    "clickedCategories": [
+      {
+        "category": "Career",
+        "count": 7,
+        "lastClicked": "2025-12-25T15:20:10.000+00:00"
+      },
+      {
+        "category": "Business",
+        "count": 4,
+        "lastClicked": "2025-12-24T12:30:25.000+00:00"
+      },
+      {
+        "category": "Information Technology",
+        "count": 3,
+        "lastClicked": "2025-12-24T10:15:00.000+00:00"
+      }
+    ],
+    "searchQueries": [
+      {
+        "query": "career development",
+        "timestamp": "2025-12-23T09:30:15.000+00:00"
+      },
+      {
+        "query": "professional networking",
+        "timestamp": "2025-12-24T11:45:20.000+00:00"
+      },
+      {
+        "query": "internship opportunities",
+        "timestamp": "2025-12-25T13:20:35.000+00:00"
+      }
+    ],
+    "registeredEvents": [
+      {
+        "eventId": {
+          "$oid": "697d03c0ae754a798a807605"
+        },
+        "registeredAt": "2025-12-26T04:21:01.441+00:00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "697d04baae754a798a80761a"
+  },
+  "eventId": {
+    "$oid": "697d03c0ae754a798a807605"
+  },
+  "field": [
+    {
+      "label": "Full Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "label": "Year of Study",
+      "type": "select",
+      "options": [
+        "Year 1",
+        "Year 2",
+        "Year 3"
+      ],
+      "required": false
+    },
+    {
+      "label": "Questions/Remarks",
+      "type": "textarea",
+      "required": false
+    }
+  ],
+  "isLocked": false
+},
+{
+  "_id": {
+    "$oid": "697d04baae754a798a80761b"
+  },
+  "eventId": {
+    "$oid": "697d03c0ae754a798a807606"
+  },
+  "field": [
+    {
+      "label": "Email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "label": "Full Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Contact Number",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "Course/Programme",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "isLocked": false
+},
+{
+  "_id": {
+    "$oid": "697d04baae754a798a80761c"
+  },
+  "eventId": {
+    "$oid": "697d03c0ae754a798a807607"
+  },
+  "field": [
+    {
+      "label": "Full Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Student ID",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "Contact Number",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "T-Shirt Size",
+      "type": "select",
+      "options": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "required": false
+    }
+  ],
+  "isLocked": false
+},
+{
+  "_id": {
+    "$oid": "697d04baae754a798a80761d"
+  },
+  "eventId": {
+    "$oid": "697d03c0ae754a798a807608"
+  },
+  "field": [
+    {
+      "label": "Full Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "Student ID",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "Experience Level",
+      "type": "select",
+      "options": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "required": false
+    },
+    {
+      "label": "Course/Programme",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "isLocked": false
+}]

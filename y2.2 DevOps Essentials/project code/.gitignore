@@ -1,0 +1,28 @@
+# Node / JS
+node_modules/
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary JSON backups
+utils/temp*.json
+
+# Temporary CSS or debug files
+public/css/temp*.css
+
+# Environment files (if any)
+.env
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

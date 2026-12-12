@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCN Carnival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div>
+            <h1>CCN Carnival</h1>
+            <p>Register stalls, manage inventory, buy items, process refunds and withdraw funds.</p>
+        </div>
+
+        <div class="wallet-panel">
+            <span id="networkBadge" class="badge">Network: not connected</span>
+            <span id="walletLabel">Wallet not connected</span>
+            <button id="connectBtn" class="btn btn-primary">Connect Wallet</button>
+            <button id="disconnectBtn" class="btn btn-secondary" hidden>Disconnect</button>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <button class="nav-btn active" data-section="browseSection">Browse Stalls</button>
+        <button class="nav-btn" data-section="registerSection">Register Stall</button>
+        <button id="ownerNavBtn" class="nav-btn" data-section="ownerSection" hidden>My Stall</button>
+        <button id="organiserNavBtn" class="nav-btn" data-section="organiserSection" hidden>Organiser</button>
+    </nav>
+
+    <main class="container">
+        <div id="messageBox" class="message" hidden></div>
+
+        <section id="browseSection" class="page-section">
+            <div class="section-header">
+                <div>
+                    <h2>Browse Stalls</h2>
+                    <p>View available inventory and purchase items using MetaMask.</p>
+                </div>
+                <button id="refreshBtn" class="btn btn-secondary">Refresh</button>
+            </div>
+            <article class="card">
+                <h3>Secure Payment ID</h3>
+
+                <p id="randomIdStatus">
+                    Generate a Chainlink VRF payment ID before purchasing.
+                </p>
+
+                <p>
+                    Payment ID:
+                    <strong id="randomIdValue">Not generated</strong>
+                </p>
+
+                <button id="generateRandomIdBtn" class="btn btn-secondary" type="button">
+                    Generate Payment ID
+                </button>
+            </article>
+            <div id="stallList" class="grid">
+                <article class="card">
+                    <p>Connect your wallet to load stalls.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="registerSection" class="page-section" hidden>
+            <div class="section-header">
+                <div>
+                    <h2>Register a Stall</h2>
+                    <p>Each wallet can register only one stall.</p>
+                </div>
+            </div>
+
+            <form id="registerForm" class="card form-card">
+                <label for="stallName">Stall name</label>
+                <input id="stallName" type="text" required maxlength="80" placeholder="Example: Burger Barn">
+
+                <label for="stallDescription">Description</label>
+                <textarea id="stallDescription" rows="5" required maxlength="300"
+                    placeholder="Describe what your stall sells"></textarea>
+
+                <button type="submit" class="btn btn-primary">Register Stall</button>
+            </form>
+        </section>
+
+        <section id="ownerSection" class="page-section" hidden>
+            <div class="section-header">
+                <div>
+                    <h2 id="ownerTitle">My Stall</h2>
+                    <p>Manage items and withdrawal.</p>
+                </div>
+            </div>
+
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <span>Stall ID</span>
+                    <strong id="ownerStallId">-</strong>
+                </article>
+                <article class="summary-card">
+                    <span>Contract funds</span>
+                    <strong id="ownerFunds">0 ETH</strong>
+                </article>
+                <article class="summary-card">
+                    <span>Withdrawal status</span>
+                    <strong id="ownerWithdrawalStatus">Not approved</strong>
+                </article>
+            </div>
+
+            <form id="addItemForm" class="card form-card">
+                <h3>Add Item</h3>
+
+                <label for="addItemName">Item name</label>
+                <input id="addItemName" type="text" required maxlength="80">
+
+                <label for="addItemPrice">Price (SGD)</label>
+                <input id="addItemPrice" type="number" required min="0.01" step="0.01" placeholder="5.50">
+
+                <label for="addItemQuantity">Quantity</label>
+                <input id="addItemQuantity" type="number" required min="0" step="1" placeholder="20">
+
+                <button type="submit" class="btn btn-primary">Add Item</button>
+            </form>
+
+            <article class="card">
+                <div class="section-header compact">
+                    <div>
+                        <h3>Items</h3>
+                        <p>Edit inventory or deactivate items.</p>
+                    </div>
+                </div>
+                <div id="ownerItems" class="table-wrap"></div>
+            </article>
+
+            <article class="card">
+                <div class="section-header compact">
+                    <div>
+                        <h3>Payment History</h3>
+                        <p>View payments made to your stall and refund eligible orders.</p>
+                    </div>
+                </div>
+
+                <div id="ownerPayments" class="table-wrap"></div>
+            </article>
+
+            <article class="card withdrawal-card">
+                <div>
+                    <h3>Withdraw Stall Funds</h3>
+                    <p>Requires organiser approval and the contract withdrawal start time to have passed.</p>
+                </div>
+                <button id="withdrawBtn" class="btn btn-primary">Withdraw Funds</button>
+            </article>
+        </section>
+
+        <section id="organiserSection" class="page-section" hidden>
+            <div class="section-header">
+                <div>
+                    <h2>Organiser Dashboard</h2>
+                    <p>Approve stall owners to withdraw their collected funds.</p>
+                </div>
+            </div>
+
+            <article class="card form-card">
+                <h3>Change Withdrawal Start Time</h3>
+
+                <label for="withdrawalDateTime">
+                    New withdrawal date and time
+                </label>
+
+                <input id="withdrawalDateTime" type="datetime-local" required>
+
+                <p>
+                    Current withdrawal time:
+                    <strong id="currentWithdrawalTime">
+                        Loading...
+                    </strong>
+                </p>
+
+                <button id="updateWithdrawalTimeBtn" class="btn btn-primary">
+                    Update Withdrawal Time
+                </button>
+            </article>
+
+            <div id="organiserStalls" class="grid"></div>
+        </section>
+    </main>
+
+    <footer>CCN Carnival Smart Contract Application</footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

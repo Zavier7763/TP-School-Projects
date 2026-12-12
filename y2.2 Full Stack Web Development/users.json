@@ -1,0 +1,55 @@
+[{
+  "_id": {
+    "$oid": "697d0375ae754a798a8075fe"
+  },
+  "username": "alexchen",
+  "email": "alexchen@gmail.com",
+  "password": "Alex123!",
+  "role": "student",
+  "profileVisibility": "private",
+  "interestedEvents": [
+    {
+      "$oid": "697d03c0ae754a798a807605"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "697d0375ae754a798a8075ff"
+  },
+  "username": "mialee",
+  "email": "mialee@gmail.com",
+  "password": "Mia456!",
+  "role": "student",
+  "profileVisibility": "public",
+  "interestedEvents": [
+    {
+      "$oid": "697d03c0ae754a798a807606"
+    },
+    {
+      "$oid": "697d03c0ae754a798a807608"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "697d0375ae754a798a807600"
+  },
+  "username": "rajanpatel",
+  "email": "rajanpatel@gmail.com",
+  "password": "Rajan789!",
+  "role": "student",
+  "profileVisibility": "public",
+  "interestedEvents": []
+},
+{
+  "_id": {
+    "$oid": "697d0375ae754a798a807601"
+  },
+  "username": "adminuser",
+  "email": "admin@gmail.com",
+  "password": "Admin@2025",
+  "role": "admin",
+  "profileVisibility": "private",
+  "interestedEvents": []
+}]

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<head>
+
+    <title>Edit Items Page</title>
+    <link rel="stylesheet" href="css/edit_items_page.css">
+
+</head>
+
+<body>
+    <header>
+
+        <h1>Edit Vending Machine Item</h1>
+        <a href="add_items_page.html" class="add_link">← Back to Add Items Page</a>
+
+    </header>
+
+    <section class="edit_item">
+
+        <form id="editItemForm" action="/edit_item" method="POST" enctype="multipart/form-data">
+            <input type="hidden" id="item_id" name="item_id">
+            <input type="hidden" id="current_image_name" name="current_image_name"> 
+
+            <label for="item_name">Item Name:</label>
+            <input type="text" id="item_name" name="item_name" maxlength="50" required>
+
+            <label for="item_cost">Item Cost:</label>
+            <input type="number" id="item_cost" name="item_cost" min="0.01" step="0.01" required>
+
+            <label for="item_image">Item Image:</label>
+            <input type="text" id="item_image" name="item_image" maxlength="50" required>
+
+            <label for="item_availability">Item Availability:</label>
+            <select id="item_availability" name="item_availability" required>
+                <option value="Available">Available</option>
+                <option value="Out of Stock">Out of Stock</option>
+            </select>
+
+            <label for="item_quantity">Total Quantity:</label>
+            <input type="number" id="item_quantity" name="item_quantity" min="0" required>
+
+            <button type="submit" form="editItemForm" class="edit_item_button">Confirm Edit</button>
+
+        </form>
+    </section>
+
+    <section class="quantity_table">
+        <h2>Manage Quantity by Vending Machine</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Vending Machine Location</th>
+                    <th>Item Name</th>
+                    <th>Current Quantity</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="quantityTableBody">
+
+            </tbody>
+        </table>
+    </section>
+
+    <section class="items_table">
+
+        <h2>Existing Items</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Cost</th>
+                    <th>Availability</th>
+                    <th>Quantity</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="itemsTableBody">
+
+            </tbody>
+        </table>
+    </section>
+
+    <script src="js/edit_items_page.js"></script>
+</body>
+</html>

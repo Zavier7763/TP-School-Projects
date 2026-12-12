@@ -1,0 +1,95 @@
+[
+  {
+    "id": "1",
+    "name": "New Name",
+    "description": "New Desc",
+    "ingredients": [
+      "flour",
+      "water"
+    ],
+    "steps": [
+      "knead",
+      "bake"
+    ],
+    "timeRequired": "30 mins",
+    "servings": 4,
+    "difficulty": "Hard"
+  },
+  {
+    "id": "2",
+    "name": "Beef Wellington",
+    "description": "Beef wrapped in mushrooms and puff pastry, baked until golden brown. A fancy dish.",
+    "ingredients": [
+      "Beef fillet",
+      "Puff pastry",
+      "Mushrooms",
+      "Egg wash"
+    ],
+    "steps": [
+      "Sear beef.",
+      "Wrap in pastry.",
+      "Bake until golden."
+    ],
+    "timeRequired": "1 hour",
+    "servings": 6,
+    "difficulty": "Hard"
+  },
+  {
+    "id": "3",
+    "name": "Creamy Garlic Butter Chicken",
+    "description": "A rich and flavorful chicken dish cooked in creamy garlic butter sauce.",
+    "ingredients": [
+      "Chicken breast",
+      "Garlic",
+      "Butter",
+      "Cream"
+    ],
+    "steps": [
+      "Cook chicken.",
+      "Make sauce.",
+      "Combine."
+    ],
+    "timeRequired": "30 minutes",
+    "servings": 2,
+    "difficulty": "Medium"
+  },
+  {
+    "id": "4",
+    "name": "Fluffy Homemade Pancakes",
+    "description": "A quick and homemade fluffy pancake recipe made with basic ingredients.",
+    "ingredients": [
+      "Flour",
+      "Milk",
+      "Eggs",
+      "Sugar"
+    ],
+    "steps": [
+      "Mix dry ingredients.",
+      "Add wet ingredients.",
+      "Cook on pan."
+    ],
+    "timeRequired": "15 minutes",
+    "servings": 4,
+    "difficulty": "Easy"
+  },
+  {
+    "id": "5",
+    "name": "Spaghetti Bolognese",
+    "description": "Classic Italian pasta dish with rich meat sauce.",
+    "ingredients": [
+      "Spaghetti",
+      "Minced Beef",
+      "Tomato Sauce",
+      "Onion"
+    ],
+    "steps": [
+      "Boil pasta.",
+      "Cook meat and onions.",
+      "Add sauce and simmer.",
+      "Combine."
+    ],
+    "timeRequired": "45 minutes",
+    "servings": 3,
+    "difficulty": "Medium"
+  }
+]

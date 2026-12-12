@@ -1,0 +1,128 @@
+[
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807612"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807607"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075fe"
+    },
+    "fieldAnswers": {
+      "Full Name": "Alex Chen",
+      "Student ID": "4328905E",
+      "Contact Number": "+65 9120 4904",
+      "T-Shirt Size": "M"
+    },
+    "submittedAt": "2025-12-26T04:08:42.600+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807613"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807607"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075ff"
+    },
+    "fieldAnswers": {
+      "Full Name": "Mia Lee",
+      "Student ID": "8054934D",
+      "Contact Number": "+65 5498 3232",
+      "T-Shirt Size": "M"
+    },
+    "submittedAt": "2025-12-26T04:10:00.183+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807614"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075fe"
+    },
+    "fieldAnswers": {
+      "Full Name": "Alex Chen",
+      "Email": "alexchen@gmail.com",
+      "Year of Study": "Year 2",
+      "Questions/Remarks": "nil"
+    },
+    "submittedAt": "2025-12-26T04:19:12.080+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807615"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075ff"
+    },
+    "fieldAnswers": {
+      "Full Name": "Mia Lee",
+      "Email": "mialee@gmail.com",
+      "Year of Study": "Year 1",
+      "Questions/Remarks": "nil"
+    },
+    "submittedAt": "2025-12-26T04:20:01.722+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807616"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "fieldAnswers": {
+      "Full Name": "Rajan Patel",
+      "Email": "rajanpatel@gmail.com",
+      "Year of Study": "Year 3",
+      "Questions/Remarks": "how long is the bootcamp?"
+    },
+    "submittedAt": "2025-12-26T04:21:01.441+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807617"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807606"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a8075fe"
+    },
+    "fieldAnswers": {
+      "Email": "alexchen@gmail.com",
+      "Full Name": "Alex Chen",
+      "Contact Number": "+65 0976 9320",
+      "Course/Programme": "Information Technology"
+    },
+    "submittedAt": "2025-12-26T04:22:21.059+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d047bae754a798a807618"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807608"
+    },
+    "userId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "fieldAnswers": {
+      "Full Name": "Mia Lee",
+      "Student ID": "6904234W",
+      "Experience Level": "Intermediate",
+      "Course/Programme": "Cybersecurity"
+    },
+    "submittedAt": "2025-12-26T04:23:08.485+00:00"
+  }
+]

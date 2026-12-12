@@ -1,0 +1,167 @@
+.eventdetails-page {
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+.eventdetails-page .container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px 40px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.eventdetails-page .meta {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.eventdetails-page h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.eventdetails-page h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.eventdetails-page p {
+  line-height: 1.6;
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.eventdetails-page .tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.eventdetails-page .tag {
+  display: inline-block;
+  background-color: #666666;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.eventdetails-page .tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+.eventdetails-page .description {
+  white-space: pre-line;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.eventdetails-page .button-bar {
+  margin-top: 30px;
+}
+
+.eventdetails-page .button-bar button {
+  margin-right: 10px;
+}
+
+.eventdetails-page .register-btn {
+  padding: 8px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.eventdetails-page .register-btn:hover {
+  background: #218838;
+}
+
+.eventdetails-page .registered-btn {
+  padding: 8px 20px;
+  background: #5cb85c;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: default;
+  opacity: 0.9;
+}
+
+.eventdetails-page .ended-btn {
+  padding: 8px 10px;
+  background: #888;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.eventdetails-page .edit-event-btn {
+  padding: 8px 20px;
+  background: #ffc107;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.eventdetails-page .edit-event-btn:hover {
+  background: #e0a800;
+}
+
+.eventdetails-page .edit-form-btn {
+  padding: 8px 20px;
+  background: #f4c430;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.eventdetails-page .edit-form-btn:hover {
+  background: #d9ac28;
+}
+
+.eventdetails-page .close-registration-btn {
+  padding: 8px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.eventdetails-page .close-registration-btn:hover {
+  background: #45a049;
+}
+
+.eventdetails-page .delete-btn {
+  padding: 8px 20px;
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.eventdetails-page .delete-btn:hover {
+  background: #c62828;
+}

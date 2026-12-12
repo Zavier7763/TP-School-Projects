@@ -1,0 +1,107 @@
+.profile-page-container {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.profile-page-username {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.profile-page-privacy-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+    gap: 10px;
+}
+
+.profile-page-privacy-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.profile-page-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 24px;
+}
+
+.profile-page-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.profile-page-slider {
+    position: absolute;
+    cursor: pointer;
+    border-radius: 34px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.3s;
+}
+
+.profile-page-slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.profile-page-switch input:checked+.profile-page-slider {
+    background-color: #28a745;
+}
+
+.profile-page-switch input:checked+.profile-page-slider:before {
+    transform: translateX(22px);
+}
+
+.profile-page-section {
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.profile-page-h2 {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.profile-page-top-gap {
+    margin-top: 55px;
+}
+
+.profile-page-divider {
+    width: 100%;
+    height: 1px;
+    background-color: #ccc;
+    margin: 10px 0 20px;
+}
+
+.profile-page-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1040px;
+}
+
+.profile-page-empty {
+    font-size: 14px;
+    color: #555;
+    padding: 6px 0 20px;
+}

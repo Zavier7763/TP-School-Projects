@@ -1,0 +1,93 @@
+[
+  {
+    "_id": {
+      "$oid": "697d0405ae754a798a80760a"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "senderId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "participantIds": [
+      {
+        "$oid": "697d0375ae754a798a8075fe"
+      },
+      {
+        "$oid": "697d0375ae754a798a8075ff"
+      },
+      {
+        "$oid": "697d0375ae754a798a807600"
+      }
+    ],
+    "type": "REMINDER",
+    "message": "Web Development Bootcamp starts in 5 days! Make sure to have Node.js installed.",
+    "sentAt": "2025-12-26T04:23:54.696+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d0405ae754a798a80760b"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807605"
+    },
+    "senderId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "participantIds": [
+      {
+        "$oid": "697d0375ae754a798a8075fe"
+      },
+      {
+        "$oid": "697d0375ae754a798a8075ff"
+      },
+      {
+        "$oid": "697d0375ae754a798a807600"
+      }
+    ],
+    "type": "UPDATE",
+    "message": "Room changed from the lecture theater to 03-07-45. See you there!",
+    "sentAt": "2025-12-26T04:24:37.388+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d0405ae754a798a80760c"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807606"
+    },
+    "senderId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "participantIds": [
+      {
+        "$oid": "697d0375ae754a798a8075fe"
+      }
+    ],
+    "type": "REMINDER",
+    "message": "AI leaning workshop is coming up on January 10th. Bring your laptop!",
+    "sentAt": "2025-12-26T04:25:54.085+00:00"
+  },
+  {
+    "_id": {
+      "$oid": "697d0405ae754a798a80760d"
+    },
+    "eventId": {
+      "$oid": "697d03c0ae754a798a807607"
+    },
+    "senderId": {
+      "$oid": "697d0375ae754a798a807600"
+    },
+    "participantIds": [
+      {
+        "$oid": "697d0375ae754a798a8075fe"
+      },
+      {
+        "$oid": "697d0375ae754a798a8075ff"
+      }
+    ],
+    "type": "UPDATE",
+    "message": "Sports Day results: Tech Titans won the basketball tournament! Congrats!",
+    "sentAt": "2025-12-26T04:26:31.097+00:00"
+  }
+]

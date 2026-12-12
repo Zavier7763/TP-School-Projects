@@ -1,0 +1,19 @@
+changelog:
+  exclude:
+    labels:
+      - invalid
+      - question
+      - duplicate
+      - wontfix
+  categories:
+    - title: New Features & Enhancements
+      labels:
+        - enhancement
+        - 'good first issue'
+        - 'help wanted'
+    - title: Bug Fixes
+      labels:
+        - bug
+    - title: Documentation
+      labels:
+        - documentation
