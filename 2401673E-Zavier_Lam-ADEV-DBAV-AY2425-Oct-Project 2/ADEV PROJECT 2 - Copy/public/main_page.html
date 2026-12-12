@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>Main Page</title>
+    <link rel="stylesheet" href="css/main_page.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Main Page</h1>
+    </header>
+
+    <div class="all_content">
+
+        <aside class="sidebar">
+
+            <div class="add_item_section">
+                <a href="add_items_page.html">+ Add New Item</a>
+            </div>
+
+            <section class="filter">
+                <h2>Filter</h2>
+                <form>
+                    <select id="block_filter">
+                        <option value="">Loading blocks...</option>
+                    </select>
+                </form>
+            </section>
+
+            <h2>Low Stock Items<br>Less than 5 left!</br></h2>
+
+            <section class="low_stock">
+                <ul id="low_stock_items">
+                    <li>Loading low stock items...</li>
+                </ul>
+            </section>              
+            
+        </aside>
+
+        <main>
+
+            <section class="all_vending_machines">
+
+                <h2>All Vending Machines</h2>
+
+                <div id="vending_machines_container">
+                    <p>Loading vending machines...</p>
+                </div>
+
+            </section>
+            
+        </main>
+
+    </div>
+    
+    <script src="js/main_page.js"></script>
+</body>
+</html>
